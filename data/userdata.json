@@ -1,0 +1,27 @@
+{
+    "USER_DETAILS_1":{
+        "FIRST_NAME":"ROHAN",
+        "LAST_NAME":"SHARMA",
+        "TELEPHONE":"8383449038"
+    },
+    "USER_DETAILS_2":{
+        "FIRST_NAME":"RASHMIKA",
+        "LAST_NAME":"MANDHANA",
+        "TELEPHONE":"abcsdx"
+    },
+    "USER_DETAILS_3":{
+        "FIRST_NAME":"VIJAY",
+        "LAST_NAME":"DEVARKONDA",
+        "TELEPHONE":"8294349038"
+    },
+    "INVALID_USER_DETAILS":{
+        "FIRST_NAME":"VIRUSH",
+        "LAST_NAME":"GUPTA",
+        "TELEPHONE":"8383449038"
+    },
+    "PRODUCT_DETAILS":{
+        "PRODUCT_NAME":"MacBook",
+        "PRODUCT_QUANTITY":"2",
+        "TOTAL_PRICE":"$1,204.00"
+    }
+}

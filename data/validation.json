@@ -1,0 +1,41 @@
+{   
+       
+    "VISIBILITY_CHECKS":{
+        "LOGO_VISIBLE":"OpenCart Logo visibility validation",
+        "REGISTER_BTN_VISIBILITY":"Register button visibility validation",
+        "LOGIN_BTN_VISIBILITY":"Login button visibility validation",
+        "RETURNING_CUSTOMER_TEXT_VISIBLE":"Returning Customer text visibility validation",
+        "MY_ORDERS_VISIBLE":"My Orders text visibility validation",
+        "INVALID_LOGIN_WARNING_VISIBLE":"Invalid login warning visibility validation",
+        "ALREADY_REGISTERED_EMAIL_WARNING_VISIBLE":"Already registered email warning visibility validation",
+        "NO_PRODUCT_FOUND_VISIBLE":"No product found visibility validation",
+        "SEARCH_PRODUCT_VISIBLE":"Searched product visibility validation"
+    },
+    "STATE_MESAGE":{
+        "NAVIGATED_TO_HOME_PAGE":"Successfully navigated to home page"
+    },
+    "CLICK_ACTIONS":{
+        "MY_ACCOUNT_CLICK":"Clicking on My Account",
+        "REGISTER_CLICK":"Clicking on Register",
+        "PRIVACY_POLICY_CLICK":"Clicking on Privacy Policy",
+        "CONTINUE_BUTTON_CLICK":"Clicking on Continue button",
+        "LOGIN_OPTION_CLICK":"Clicking on Login option",
+        "LOGIN_BUTTON_CLICK":"Clicking on Login button",
+        "LOGO_CLICK":"Clicking on OpenCart logo",
+        "SEARCH_BUTTON_CLICK":"Clicking on Search button",
+        "CATEGORY_DROPDOWN_CLICK":"Clicking on category dropdown"
+    },
+    "FILL_ACTIONS":{
+        "FIRST_NAME":"Filling first name",
+        "LAST_NAME":"Filling last name",
+        "EMAIL":"Filling email",
+        "TELEPHONE":"Filling telephone",
+        "PASSWORD":"Filling password",
+        "CONFIRM_PASSWORD":"Filling confirm password",
+        "LOGIN_EMAIL":"Filling login email",
+        "LOGIN_PASSWORD":"Filling login password",
+        "SEARCH_INPUT":"Filling search field",
+        "CATEGORY_SELECTION":"Selecting category"
+    }
+    
+}
