@@ -4,7 +4,7 @@ import user from '../../data/userdata.json'
 import { time } from 'node:console';
 // require('dotenv').config()
 
-test('TC_RF_103: Validate Registering an Account by providing an invalid phone number', async({page})=>{
+test('Regression: TC_RF_103_Validate Registering an Account by providing an invalid phone number', async({page})=>{
     const home = new Sections.HomePage(page)
     const registration = new Sections.RegistrationPage(page)
     await home.NAVIGATE_TO_HOME_PAGE()

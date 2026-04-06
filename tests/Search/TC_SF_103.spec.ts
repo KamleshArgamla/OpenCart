@@ -1,7 +1,7 @@
 import { test } from '@playwright/test'
 import * as Sections from '../../pages/PageIndex'
 
-test ('TC_SF_103: Validate that user can search for the pduct with search criteria', async({page}) => {
+test ('Regression: TC_SF_103_Validate that user can search for the pduct with search criteria', async({page}) => {
     const search = new Sections.SearchPage(page)
     const login = new Sections.LoginPage(page)
     const productName = 'iMac'

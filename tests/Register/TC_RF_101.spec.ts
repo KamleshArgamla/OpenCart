@@ -4,7 +4,7 @@ import user from '../../data/userdata.json'
 import { time } from 'node:console';
 // require('dotenv').config()
 
-test('TC_RF_101: Validate that user can register a new account', async({page})=>{
+test('Sanity: TC_RF_101_Validate that user can register a new account', async({page})=>{
     const home = new Sections.HomePage(page)
     const registration = new Sections.RegistrationPage(page)
     await home.NAVIGATE_TO_HOME_PAGE()
