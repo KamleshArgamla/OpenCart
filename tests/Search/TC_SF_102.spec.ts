@@ -1,6 +1,6 @@
 import { test } from '@playwright/test'
 import * as Sections from '../../pages/PageIndex'
-test ('TC_SF_102: Validate that user can search for a product with invalid name', async({page})=>{
+test ('Regression: TC_SF_102_Validate that user can search for a product with invalid name', async({page})=>{
     const search = new Sections.SearchPage(page)
     const login = new Sections.LoginPage(page)
     const searchInputLocator = search.searchInput;

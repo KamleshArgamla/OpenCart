@@ -2,7 +2,7 @@ import {test,Page } from "@playwright/test";
 import * as Sections from '../../pages/PageIndex'
 import user from '../../data/userdata.json'
 
-test('TC_RF_102: Validate that user cannot register with an already registered email', async({page})=>{
+test('Regression: TC_RF_102_Validate that user cannot register with an already registered email', async({page})=>{
     const home = new Sections.HomePage(page)
     const login = new Sections.LoginPage(page)
     const registration = new Sections.RegistrationPage(page)
